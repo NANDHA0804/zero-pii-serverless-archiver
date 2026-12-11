@@ -1,0 +1,15 @@
+# Private live deployment config (only commit Config.example.gs)
+src/Config.gs
+Config.gs
+
+# Google clasp & local credentials
+.clasp.json
+.clasprc.json
+.env
+*.secret
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
